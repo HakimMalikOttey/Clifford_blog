@@ -1,26 +1,207 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* COLORS */
+  /* Pallete */
+  --bg: #0b0b0c;
+  /* Surface */
+  --surface: #151517;
+  --surface-hover: #1b1b1e;
+  --surface-raised: #1f1f23;
+  /* Border */
+  --border: #26262a;
+  --border-strong: #5a5a60;
+  /* Text */
+  --text: #ededed;
+  --text-body: #d4d4d8;
+  --text-muted: #8a8a8f;
+  --text-disabled: #5a5a60;
+  /* Red */
+  --red: #e11d2e;
+  --red-text: #ff4d5a;
+  --red-hover: #ff7a84;
+  --red-tint: #2a0e11;
+  /* On */
+  --on-red: #ffffff;
+  /* TYPOGRAPHY */
+  --display: 40px;
+  --heading: 28px;
+  --site-name: 20px;
+  --row-title: 17px;
+  --article: 17px;
+  --ai: 15px;
+  --small: 14px;
+  --caption: 13px;
+  --label: 12px;
+  /* SPACING */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  /* CORNER RADIUS */
+  --radius-sm: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+  /* SIZE */
+  --control-height: 44px;
+  --row-height: 60px;
+  --content-width: 960px;
+  --article-width: 760px;
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  height: 100%;
+  width: 100%;
+  background-color: var(--bg);
+  font-family: var(--font-inter);
+  color: var(--text);
 }
+.content {
+  min-height: 625px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.cards {
+  flex: 1;
+}
+.mainPage {
+  padding-left: 200px;
+  padding-right: 200px;
+}
+.sort {
+  padding-top: var(--space-3);
+  padding-bottom: var(--space-3);
+}
+hr {
+  border: 0;
+  border-top: 1px solid #26262a;
+}
+/* .header{
+  width:100%;
+  height: 80px;
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+hr{
+  border:0;
+  border-top: 1px solid #26262A;
+}
+.edges{
+  padding-left: 20px;
+  padding-right:20px;
+}
+.name{
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.header * {
+  display:inline-block;
+}
+.post-display{
+  padding-top: 20px;
+  padding-bottom: 20px;
+  width: 100%;
+  min-height:675px;
+  display: flex;
+  flex-direction: column;
+  
+}
+.mainContent form{
+  display:flex;
+  flex-direction: row;
+  padding-left:20px;
+  padding-right:20px ;
+  justify-content: space-between;
+  
+}
+.mainContent form input{
+  border: 1px solid #26262A;
+  border-radius:10px;
+  background-color: #1B1B1E;
+  height: 50px;
+}
+input:focus{
+  outline:none;
+}
+
+.sortSearch{
+  display:flex;
+  flex-direction: column;
+  width: 100%;
+  padding-right:40px;
+}
+#footer{
+  width:100%;
+  height: 80px;
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  justify-content:center;
+}
+.centerAlign{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.postPreview *{
+  display: inline-block;
+}
+.content{
+  width:100%;
+  height:70px;
+  background-color: #1B1B1E;
+  display:flex;
+  flex-direction:row;
+  justify-content: space-between;
+  align-items:center;
+  border-radius: 10px;
+  border: 1px solid #26262A;
+}
+.content *{
+  padding-left:10px;
+  padding-right:10px;
+}
+.postPreview{
+  padding-left:20px;
+  padding-right:20px;
+  padding-top:10px;
+}
+.flex-wrapper{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-direction: column;
+  height:100%;
+}
+.mainContent{
+  /* padding-left:80px;
+  padding-right:80px; 
+flex:1;
+}
+.post-title{
+  width:100%;
+}
+.post-id p, .post-title p, .post-likes p{
+font-size: 1.2rem;
+}
+.navButtons{
+  height: 50px;
+}
+.navButtons button{
+  padding: 5px;
+}
+.navButtons button div{
+  padding-top:14px;
+  padding-bottom:14px;
+  padding-left:20px;
+  padding-right:20px;
+  border-radius: 10px;
+  border: 1px solid #26262A;
+} */

@@ -1,0 +1,31 @@
+.postPreview {
+  padding-top: var(--space-3);
+  padding-bottom: var(--space-3);
+}
+.content {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: var(--row-height);
+  background-color: var(--surface);
+  padding-inline: var(--space-3);
+  border: 1px solid #26262a;
+  border-radius: var(--radius-sm);
+}
+.postTitle {
+  padding-left: var(--space-3);
+  padding-right: var(--space-3);
+  flex: 1;
+}
+.postLikes {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.postLikes p {
+  padding-left: var(--space-3);
+}
+.searchIcon {
+  flex: 0 0 auto;
+}

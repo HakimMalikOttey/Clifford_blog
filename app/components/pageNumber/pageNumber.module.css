@@ -1,0 +1,42 @@
+.pageNavigation {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: var(--row-height);
+}
+.pageButton {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  min-width: 50px;
+  margin: 4px;
+  padding: 10px;
+  background-color: var(--red);
+  border: 1px solid #26262a;
+  border-radius: var(--radius-sm);
+}
+.pageButtonalt {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  min-width: 50px;
+  margin: 4px;
+  padding: 10px;
+  border: 1px solid #26262a;
+  border-radius: var(--radius-sm);
+}
+.pageButtondeactivated {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  min-width: 50px;
+  margin: 4px;
+  padding: 10px;
+  /* border: 1px solid #26262a;
+  background-color: var(--red); */
+  border-radius: var(--radius-sm);
+}
